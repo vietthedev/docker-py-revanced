@@ -1,1 +1,269 @@
-{}
+{
+    "youtube_music": {
+        "app_version": "9.35.54",
+        "patches_versions": [
+            "v2.5.0"
+        ],
+        "cli_version": "v2.6.3",
+        "ms_epoch_since_patched": 1796395320028,
+        "date_patched": "2026-12-04 14:42:00.027802+05:30",
+        "app_dump": {
+            "app_name": "youtube_music",
+            "app_version": "9.35.54",
+            "experiment": false,
+            "cli_dl": "https://github.com/MorpheApp/morphe-desktop",
+            "patches_dl_list": [
+                "https://github.com/MorpheApp/morphe-patches"
+            ],
+            "patches_dl": "https://github.com/MorpheApp/morphe-patches",
+            "exclude_request": [],
+            "include_request": [],
+            "resource": {
+                "cli": {
+                    "file_name": "a755977bb0e4561b1d563420cba6d4dd5d68595e48e054d89046840df1cad113.jar",
+                    "version": "v2.6.3"
+                },
+                "patches": {
+                    "file_name": "996cb4d01b7ca6ff5e35cd9e764512aeed1862a2a9d2ee4b7af2b6abc6abc62a.mpp",
+                    "version": "v2.5.0"
+                }
+            },
+            "patch_bundles": [
+                {
+                    "name": "patches",
+                    "file_name": "996cb4d01b7ca6ff5e35cd9e764512aeed1862a2a9d2ee4b7af2b6abc6abc62a.mpp",
+                    "version": "v2.5.0"
+                }
+            ],
+            "no_of_patches": 67,
+            "keystore_name": "revanced.keystore",
+            "archs_to_build": [],
+            "options_file": "options.json",
+            "download_file_name": "youtube_music.apk",
+            "download_dl": "https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=15806657&key=5b5fea5a829fe3c76fc0d60ec46c78e8d339bbd4&forcebaseapk=true",
+            "download_source": "https://www.apkmirror.com/apk/google-inc/youtube-music/",
+            "package_name": "com.google.android.apps.youtube.music",
+            "old_key": true,
+            "patches": [],
+            "space_formatted": true,
+            "cli_argsf": "",
+            "effective_cli_argsf": "morphe-cli",
+            "cli_lpargs": "",
+            "cli_pargs": "",
+            "cli_lp_args": {
+                "CMD": "list-patches",
+                "DESCRIPTIONS": "",
+                "FILTER_PACKAGE_NAME": "",
+                "INDEX": "-i",
+                "OPTIONS": "-o",
+                "PACKAGES": "-p",
+                "PATCHES": "--patches",
+                "PATCHES_POST": "",
+                "TEMPORARY_FILES_PATH": "",
+                "UNIVERSAL": "-u",
+                "VERSIONS": "-v"
+            },
+            "cli_p_args": {
+                "APK": "__POSITIONAL__",
+                "CMD": "patch",
+                "CONTINUE_ON_ERROR": "--continue-on-error",
+                "DISABLED": "-d",
+                "ENABLED": "-e",
+                "EXCLUSIVE": "--exclusive",
+                "FORCE": "--force",
+                "KEYSTORE": "--keystore",
+                "KEYSTORE_ENTRY_ALIAS": "--keystore-entry-alias=alias",
+                "KEYSTORE_ENTRY_PASSWORD": "--keystore-entry-password=ReVanced",
+                "KEYSTORE_PASSWORD": "--keystore-password=ReVanced",
+                "OPTIONS": "-O",
+                "OUTPUT": "-o",
+                "PATCHES": "-p",
+                "PATCHES_POST": "",
+                "PURGE": "",
+                "RIP_LIB": "",
+                "STRIPLIBS": "--striplibs",
+                "TEMPORARY_FILES_PATH": "-t"
+            },
+            "_cached_output_file_name": "Reyoutube_music-Version9.35.54-PatchVersionv2.5.0-PatchSet35bf57f184e7-2026DEC04.0242PM-output.apk"
+        },
+        "output_file_name": "Reyoutube_music-Version9.35.54-PatchVersionv2.5.0-PatchSet35bf57f184e7-2026DEC04.0242PM-output.apk"
+    },
+    "youtube": {
+        "app_version": "21.35.448",
+        "patches_versions": [
+            "v2.5.0"
+        ],
+        "cli_version": "v2.6.3",
+        "ms_epoch_since_patched": 1796395323074,
+        "date_patched": "2026-12-04 14:42:03.073659+05:30",
+        "app_dump": {
+            "app_name": "youtube",
+            "app_version": "21.35.448",
+            "experiment": false,
+            "cli_dl": "https://github.com/MorpheApp/morphe-desktop",
+            "patches_dl_list": [
+                "https://github.com/MorpheApp/morphe-patches"
+            ],
+            "patches_dl": "https://github.com/MorpheApp/morphe-patches",
+            "exclude_request": [],
+            "include_request": [],
+            "resource": {
+                "cli": {
+                    "file_name": "a755977bb0e4561b1d563420cba6d4dd5d68595e48e054d89046840df1cad113.jar",
+                    "version": "v2.6.3"
+                },
+                "patches": {
+                    "file_name": "996cb4d01b7ca6ff5e35cd9e764512aeed1862a2a9d2ee4b7af2b6abc6abc62a.mpp",
+                    "version": "v2.5.0"
+                }
+            },
+            "patch_bundles": [
+                {
+                    "name": "patches",
+                    "file_name": "996cb4d01b7ca6ff5e35cd9e764512aeed1862a2a9d2ee4b7af2b6abc6abc62a.mpp",
+                    "version": "v2.5.0"
+                }
+            ],
+            "no_of_patches": 133,
+            "keystore_name": "revanced.keystore",
+            "archs_to_build": [],
+            "options_file": "options.json",
+            "download_file_name": "youtube.apk",
+            "download_dl": "https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=15878135&key=48ad625f4c7f3d3385e7e46bf29294137b782bbf&forcebaseapk=true",
+            "download_source": "https://www.apkmirror.com/apk/google-inc/youtube/",
+            "package_name": "com.google.android.youtube",
+            "old_key": true,
+            "patches": [],
+            "space_formatted": true,
+            "cli_argsf": "",
+            "effective_cli_argsf": "morphe-cli",
+            "cli_lpargs": "",
+            "cli_pargs": "",
+            "cli_lp_args": {
+                "CMD": "list-patches",
+                "DESCRIPTIONS": "",
+                "FILTER_PACKAGE_NAME": "",
+                "INDEX": "-i",
+                "OPTIONS": "-o",
+                "PACKAGES": "-p",
+                "PATCHES": "--patches",
+                "PATCHES_POST": "",
+                "TEMPORARY_FILES_PATH": "",
+                "UNIVERSAL": "-u",
+                "VERSIONS": "-v"
+            },
+            "cli_p_args": {
+                "APK": "__POSITIONAL__",
+                "CMD": "patch",
+                "CONTINUE_ON_ERROR": "--continue-on-error",
+                "DISABLED": "-d",
+                "ENABLED": "-e",
+                "EXCLUSIVE": "--exclusive",
+                "FORCE": "--force",
+                "KEYSTORE": "--keystore",
+                "KEYSTORE_ENTRY_ALIAS": "--keystore-entry-alias=alias",
+                "KEYSTORE_ENTRY_PASSWORD": "--keystore-entry-password=ReVanced",
+                "KEYSTORE_PASSWORD": "--keystore-password=ReVanced",
+                "OPTIONS": "-O",
+                "OUTPUT": "-o",
+                "PATCHES": "-p",
+                "PATCHES_POST": "",
+                "PURGE": "",
+                "RIP_LIB": "",
+                "STRIPLIBS": "--striplibs",
+                "TEMPORARY_FILES_PATH": "-t"
+            },
+            "_cached_output_file_name": "Reyoutube-Version21.35.448-PatchVersionv2.5.0-PatchSet35bf57f184e7-2026DEC04.0242PM-output.apk"
+        },
+        "output_file_name": "Reyoutube-Version21.35.448-PatchVersionv2.5.0-PatchSet35bf57f184e7-2026DEC04.0242PM-output.apk"
+    },
+    "musically": {
+        "app_version": "46.4.1.2024604010",
+        "patches_versions": [
+            "v1.39.0"
+        ],
+        "cli_version": "v1.13.0",
+        "ms_epoch_since_patched": 1786208174211,
+        "date_patched": "2026-08-08 16:56:14.211208+05:30",
+        "app_dump": {
+            "app_name": "musically",
+            "app_version": "46.4.1.2024604010",
+            "experiment": false,
+            "cli_dl": "https://github.com/MorpheApp/morphe-desktop",
+            "patches_dl_list": [
+                "https://github.com/MorpheApp/morphe-patches"
+            ],
+            "patches_dl": "https://github.com/MorpheApp/morphe-patches",
+            "exclude_request": [],
+            "include_request": [],
+            "resource": {
+                "cli": {
+                    "file_name": "537c8f39e05ead47782cf3065b6b75020e2cd5b10c7a6327ef9a3ced02b4c797.jar",
+                    "version": "v1.13.0"
+                },
+                "patches": {
+                    "file_name": "06c36d4be86635100072f352a83a877c10a6618b43fda8d086dc5e011476cf60.mpp",
+                    "version": "v1.39.0"
+                }
+            },
+            "patch_bundles": [
+                {
+                    "name": "patches",
+                    "file_name": "06c36d4be86635100072f352a83a877c10a6618b43fda8d086dc5e011476cf60.mpp",
+                    "version": "v1.39.0"
+                }
+            ],
+            "no_of_patches": 0,
+            "keystore_name": "revanced.keystore",
+            "archs_to_build": [],
+            "options_file": "options.json",
+            "download_file_name": "musically.apk",
+            "download_dl": "https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=15236864&key=5ff3377d21d5cf9364a0c64c080c2818471d3924&forcebaseapk=true",
+            "download_source": "https://www.apkmirror.com/apk/tiktok-pte-ltd/tik-tok-including-musical-ly/",
+            "package_name": "com.zhiliaoapp.musically",
+            "old_key": true,
+            "patches": [],
+            "space_formatted": true,
+            "cli_argsf": "",
+            "effective_cli_argsf": "morphe-cli",
+            "cli_lpargs": "",
+            "cli_pargs": "",
+            "cli_lp_args": {
+                "CMD": "list-patches",
+                "DESCRIPTIONS": "",
+                "FILTER_PACKAGE_NAME": "",
+                "INDEX": "-i",
+                "OPTIONS": "-o",
+                "PACKAGES": "-p",
+                "PATCHES": "--patches",
+                "PATCHES_POST": "",
+                "TEMPORARY_FILES_PATH": "",
+                "UNIVERSAL": "-u",
+                "VERSIONS": "-v"
+            },
+            "cli_p_args": {
+                "APK": "__POSITIONAL__",
+                "CMD": "patch",
+                "CONTINUE_ON_ERROR": "--continue-on-error",
+                "DISABLED": "-d",
+                "ENABLED": "-e",
+                "EXCLUSIVE": "--exclusive",
+                "FORCE": "--force",
+                "KEYSTORE": "--keystore",
+                "KEYSTORE_ENTRY_ALIAS": "--keystore-entry-alias=alias",
+                "KEYSTORE_ENTRY_PASSWORD": "--keystore-entry-password=ReVanced",
+                "KEYSTORE_PASSWORD": "--keystore-password=ReVanced",
+                "OPTIONS": "-O",
+                "OUTPUT": "-o",
+                "PATCHES": "-p",
+                "PATCHES_POST": "",
+                "PURGE": "",
+                "RIP_LIB": "",
+                "STRIPLIBS": "--striplibs",
+                "TEMPORARY_FILES_PATH": "-t"
+            },
+            "_cached_output_file_name": "Remusically-Version46.4.1.2024604010-PatchVersionv1.39.0-PatchSet86f2163bdc6b-2026AUG08.0456PM-output.apk"
+        },
+        "output_file_name": "Remusically-Version46.4.1.2024604010-PatchVersionv1.39.0-PatchSet86f2163bdc6b-2026AUG08.0456PM-output.apk"
+    }
+}
